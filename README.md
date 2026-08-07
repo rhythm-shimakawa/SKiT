@@ -1,1 +1,1 @@
-# skit
+# SKiT: Sparse Kinematic Transformer
